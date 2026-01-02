@@ -6,6 +6,8 @@
 
 This project is suitable for learning, experimentation, and extending client-side security concepts in frontend applications.
 
+[Step-by-step Guide to Implement a Secure Client Side Encryption in ReactJs Solution.](https://www.sevensquaretech.com/secure-client-side-encryption-reactjs-github-code/)
+
 ---
 
 ## Tech Stack
